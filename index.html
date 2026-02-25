@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ish Nokady</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #021c22, #05333b);
+  color: white;
+  overflow-x: hidden;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.wrapper {
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 20px;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.3);
+  margin: 0 auto 20px;
+  background: rgba(255,255,255,0.1) url('IN.jpg') center/cover no-repeat;
+}
+
+.profile h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.profile p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.section-title {
+  margin: 35px 0 15px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.6;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.08);
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 15px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.15);
+}
+
+.card-content {
+  display: flex;
+  align-items: center;
+}
+
+.card-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px; /* квадрат с закругленными углами */
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.card-logo img {
+  width: 70%;
+  height: 70%;
+  border-radius: 12px; /* картинка внутри тоже слегка закруглена */
+  object-fit: cover;
+}
+
+.card-text {
+  flex: 1;
+}
+
+.card-text h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.card-text p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.footer-space {
+  height: 40px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .wrapper { margin: 40px auto; padding: 10px; }
+  .profile h1 { font-size: 20px; }
+  .profile p { font-size: 13px; }
+  .section-title { font-size: 12px; }
+  .card-text h3 { font-size: 15px; }
+  .card-text p { font-size: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="wrapper">
+
+  <div class="profile">
+    <div class="avatar"></div>
+    <h1>ISH NOKADY</h1>
+    <p>The Flagship of Personal Growth</p>
+  </div>
+
+  <!-- Our Projects -->
+  <div class="section-title">Our Projects</div>
+
+  <a href="project-ish.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="IN.jpg" alt="Ish Nokady Logo"></div>
+      <div class="card-text">
+        <h3>Ish Nokady</h3>
+        <p>The first coworking space in Turkmenistan</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-it.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="IT.jpg" alt="IT Nokady Logo"></div>
+      <div class="card-text">
+        <h3>IT Nokady</h3>
+        <p>IT education in sought-after fields, 12+</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-art.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="ART.jpg" alt="Art Nokady Logo"></div>
+      <div class="card-text">
+        <h3>Art Nokady</h3>
+        <p>Creative space combining art & entrepreneurship</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-education.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="EN.jpg" alt="Education Nokady Logo"></div>
+      <div class="card-text">
+        <h3>Education Nokady</h3>
+        <p>Italian, Business English, Japanese & Chinese</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-business.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="BN.jpg" alt="Business Nokady Logo"></div>
+      <div class="card-text">
+        <h3>Business Nokady</h3>
+        <p>RaaS — Representation as a Service</p>
+      </div>
+    </div>
+  </a>
+
+  <!-- International Business Academy -->
+  <div class="section-title">International Business Academy</div>
+
+  <a href="project-miniboss.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="MB.jpg" alt="MiniBoss Logo"></div>
+      <div class="card-text">
+        <h3>MiniBoss Business School</h3>
+        <p>Entrepreneurship education for children</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-bigboss.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="BB.jpg" alt="BigBoss Logo"></div>
+      <div class="card-text">
+        <h3>BigBoss Project</h3>
+        <p>Advanced business programs for youth</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-royal.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="RBS.jpg" alt="Royal British Logo"></div>
+      <div class="card-text">
+        <h3>Royal British School</h3>
+        <p>British English linguistic project</p>
+      </div>
+    </div>
+  </a>
+
+  <a href="project-leonardo.html" class="card">
+    <div class="card-content">
+      <div class="card-logo"><img src="LEO.jpg" alt="Leonardo Logo"></div>
+      <div class="card-text">
+        <h3>Leonardo Creative Art School</h3>
+        <p>Creative and art direction programs</p>
+      </div>
+    </div>
+  </a>
+
+  <div class="footer-space"></div>
+</div>
+
+<script>
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particlesArray = [];
+
+class Particle {
+  constructor() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 2;
+    this.speedX = Math.random() * 0.5 - 0.25;
+    this.speedY = Math.random() * 0.5 - 0.25;
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if (this.x > canvas.width) this.x = 0;
+    if (this.x < 0) this.x = canvas.width;
+    if (this.y > canvas.height) this.y = 0;
+    if (this.y < 0) this.y = canvas.height;
+  }
+  draw() {
+    ctx.fillStyle = 'rgba(255,255,255,0.5)';
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI*2);
+    ctx.fill();
+  }
+}
+
+function initParticles() {
+  particlesArray = [];
+  for (let i=0;i<80;i++) particlesArray.push(new Particle());
+}
+
+function animateParticles() {
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particlesArray.forEach(p=>{p.update();p.draw();});
+  requestAnimationFrame(animateParticles);
+}
+
+initParticles();
+animateParticles();
+
+window.addEventListener('resize',()=>{
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  initParticles();
+});
+</script>
+
+</body>
+</html>
